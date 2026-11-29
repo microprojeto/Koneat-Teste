@@ -1,2 +1,2 @@
-# Koneat-1.2.4
+# Koneat-Teste
 Koneat Lite - Teste leve e rápido do domínio koneat Start no GitHub Pages.
